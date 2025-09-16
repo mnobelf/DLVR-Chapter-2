@@ -1,1 +1,0 @@
-C:\Users\mnfau\OneDrive\Desktop\2\Belajar\ math\ UI\Applied\ Deep\ Learning\Chapter\ 2\experiment_2_2\target\debug\experiment_2_2.exe: C:\Users\mnfau\OneDrive\Desktop\2\Belajar\ math\ UI\Applied\ Deep\ Learning\Chapter\ 2\experiment_2_2\src\main.rs
